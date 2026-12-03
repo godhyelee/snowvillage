@@ -9,9 +9,9 @@
 | `index.html` | 완성본(그림·소리 포함 단일 파일). 이걸 열면 바로 실행 |
 | `minigames/games.js` | **미니게임 등록 파일 — 친구들은 여기만 고치면 됨** (빌드 불필요) |
 | `minigames/example/` | iframe 방식 예제 게임 |
-| `src/` | 월드 소스(`ui_extra.js` UI·NPC·상점, `tpl_world.html` 렌더/충돌/길찾기, `zones.js` 구역) |
+| `world/` | 월드 소스 + 원본 에셋 (`./build.sh`로 index.html 재생성) |
 
-> `src/`는 참고·수정용이에요. 빌드(`mk_world.py`)는 제작 PC의 원본 이미지 폴더(`ph/` 등, 수 GB)가 있어야 해서 이 저장소만으로는 `index.html`을 다시 만들 수 없어요. 월드 수정은 저(맵 담당)에게 요청하고, 미니게임은 `minigames/` 안에서 작업하면 돼요.
+> 월드 수정 후에는 `./build.sh`로 `index.html`을 다시 만들어요 (python3 + Pillow 필요).
 
 ## 미니게임 연결 방법
 포탈 id: `jeon`(전 몰래 먹기) `kite`(연날리기) `wish`(소원나무) `pond`(눈썰매) `yut`(윷놀이) `lamp`(풍등) `tteok`(떡국 만들기)
